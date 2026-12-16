@@ -15,3 +15,6 @@ Les données correspondent aux valeurs de densité optique (DO600) mesurées à 
 ## Courbes de croissance bactérienne
 croissance bactérienne
 Ce projet est mis à disposition sous la licence MIT.
+## Méthode
+Le taux de croissance est calculé sur la
+phase exponentielle.
