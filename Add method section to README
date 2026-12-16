@@ -1,6 +1,6 @@
 # tp1-open-science-
 ## Objectif du projet
-
+## courbes de croissance bactérienne 
 Ce travail a pour but d’analyser le développement des bactéries et de comprendre comment leur croissance évolue en fonction du temps.
 
 ## Présentation des données
@@ -15,3 +15,6 @@ Les données correspondent aux valeurs de densité optique (DO600) mesurées à 
 ## Courbes de croissance bactérienne
 croissance bactérienne
 Ce projet est mis à disposition sous la licence MIT.
+## Méthode
+Le taux de croissance est calculé sur la
+phase exponentielle.
